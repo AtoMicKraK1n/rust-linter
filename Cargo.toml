@@ -1,0 +1,10 @@
+[package]
+name = "rust-linter"
+version = "0.0.1"
+authors = []
+license = ""
+edition = "2021"
+
+[dependencies]
+rustc-tools = "0.3"
+rustc-workspace-hack = "1.0.0"
