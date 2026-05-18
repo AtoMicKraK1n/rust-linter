@@ -21,6 +21,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "cargo-rust-linter"
+version = "0.0.1"
+dependencies = [
+ "rustc-tools",
+ "rustc-workspace-hack",
+]
+
+[[package]]
 name = "cargo_metadata"
 version = "0.18.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -126,14 +134,6 @@ dependencies = [
  "getrandom",
  "libredox",
  "thiserror",
-]
-
-[[package]]
-name = "rust-linter"
-version = "0.0.1"
-dependencies = [
- "rustc-tools",
- "rustc-workspace-hack",
 ]
 
 [[package]]
